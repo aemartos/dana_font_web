@@ -333,7 +333,7 @@ header.main_header {
         header.main_header .nav_line nav.main_nav .main_menu ul.main_menu_list a.active {
           color: white; }
   header.main_header .background_header {
-    background-image: url(../img/texture01op5bg100.png); }
+    background-image: url(../img/texture_header.jpg); }
     header.main_header .background_header .header_content {
       width: 70%;
       margin: 0 auto !important; }
@@ -724,6 +724,9 @@ input, select, textarea {
 .content.content-home .gif_movement_home {
   border: 0.05em solid #eee;
   margin-bottom: 4em; }
+  .content.content-home .gif_movement_home video {
+    width: 100%;
+    height: auto; }
 .content.content-home .home-video {
   margin-bottom: 0em; }
 .content.content-home .thanksto {

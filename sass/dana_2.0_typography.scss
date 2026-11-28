@@ -6,19 +6,23 @@
 
 @font-face {
   font-family: dana-expanded;
-  src: url(../fonts/dana2.0font/dana_2.0-Expanded.otf), url(../fonts/dana_2.0-Expanded.ttf), url(../fonts/dana_2.0-Expanded.eot), url(../fonts/dana_2.0-Expanded.woff), url(../fonts/dana_2.0-Expanded.woff2);
+  src: url(../fonts/dana2.0font/dana_2.0-Expanded.woff2) format("woff2"), url(../fonts/dana2.0font/dana_2.0-Expanded.woff) format("woff");
+  font-display: block;
 }
 @font-face {
   font-family: dana-semiexpanded;
-  src: url(../fonts/dana2.0font/dana_2.0-SemiExpanded.otf), url(../fonts/dana_2.0-SemiExpanded.ttf), url(../fonts/dana_2.0-SemiExpanded.eot), url(../fonts/dana_2.0-SemiExpanded.woff), url(../fonts/dana_2.0-SemiExpanded.woff2);
+  src: url(../fonts/dana2.0font/dana_2.0-SemiExpanded.woff2) format("woff2"), url(../fonts/dana2.0font/dana_2.0-SemiExpanded.woff) format("woff");
+  font-display: block;
 }
 @font-face {
   font-family: dana-regular;
-  src: url(../fonts/dana2.0font/dana_2.0-Regular.otf), url(../fonts/dana_2.0-Regular.ttf), url(../fonts/dana_2.0-Regular.eot), url(../fonts/dana_2.0-Regular.woff), url(../fonts/dana_2.0-Regular.woff2);
+  src: url(../fonts/dana2.0font/dana_2.0-Regular.woff2) format("woff2"), url(../fonts/dana2.0font/dana_2.0-Regular.woff) format("woff");
+  font-display: block;
 }
 @font-face {
   font-family: dana-semicondensed;
-  src: url(../fonts/dana2.0font/dana_2.0-SemiCondensed.otf), url(../fonts/dana_2.0-SemiCondensed.ttf), url(../fonts/dana_2.0-SemiCondensed.eot), url(../fonts/dana_2.0-SemiCondensed.woff), url(../fonts/dana_2.0-SemiCondensed.woff2);
+  src: url(../fonts/dana2.0font/dana_2.0-SemiCondensed.woff2) format("woff2"), url(../fonts/dana2.0font/dana_2.0-SemiCondensed.woff) format("woff");
+  font-display: block;
 }
 
 
